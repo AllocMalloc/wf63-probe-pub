@@ -1,0 +1,1 @@
+SECRET = "ZZSYNTHKEEP7Q4X-in-code"
